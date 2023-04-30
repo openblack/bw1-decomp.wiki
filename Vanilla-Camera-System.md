@@ -1,6 +1,9 @@
 # Camera pathing
 
-* .cam 
+## * .edt
+
+Part of CameraEditor internally
+
 ```c
 struct LH3DWay {
   uint32_t size;
