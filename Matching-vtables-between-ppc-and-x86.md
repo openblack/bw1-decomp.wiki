@@ -50,7 +50,7 @@ Each of these pointers is named thankfully and they will mostly match 1-to-1 wit
 
 ![image](https://github.com/user-attachments/assets/19550ff6-69f8-4966-9070-4a1a04dffb7a)
 
-7. Once you explore each function, you get their names and their arguments. You can then use this to define function pointer definitions for the vftable in x86. You can also go to each pointer in x86 and name those functions accordingly.
+7. Once you explore each function, you get their names and their arguments. You can then use this to define function pointer definitions for the vftable in x86. You can also go to each pointer in x86 and name those functions accordingly. Note that there are two entries called `InitEngine` and they might not be in the same position in the vftable.
 
 ![image](https://github.com/user-attachments/assets/36b8c16a-763f-4fc2-8a0c-7c1fa0504b72)
 
